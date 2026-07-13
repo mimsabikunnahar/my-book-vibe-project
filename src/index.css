@@ -1,0 +1,9 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+.playfair-display{
+  font-family: "Playfair Display";
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;
+}
